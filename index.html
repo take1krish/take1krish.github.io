@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krishnendu Bhattacharjee · DevSecOps Engineer</title>
+<meta name="description" content="DevSecOps engineer in the Netherlands: zero-downtime AWS releases with Terraform and GitHub Actions, security built in, and AI agents in operations with humans in the loop.">
+<meta name="author" content="Krishnendu Bhattacharjee">
+<link rel="canonical" href="https://take1krish.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://take1krish.github.io/">
+<meta property="og:title" content="Krishnendu Bhattacharjee · DevSecOps Engineer">
+<meta property="og:description" content="Zero-downtime cloud releases, security built in, and AI agents that do the boring parts. Based in The Hague.">
+<meta property="og:image" content="https://take1krish.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Krishnendu Bhattacharjee","jobTitle":"DevSecOps Engineer","worksFor":{"@type":"Organization","name":"Wolters Kluwer"},"address":{"@type":"PostalAddress","addressLocality":"The Hague","addressCountry":"NL"},"url":"https://take1krish.github.io/","sameAs":["https://www.linkedin.com/in/takeonekrish/","https://github.com/take1krish"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Home">krish<span>.</span>ops</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">DevSecOps Engineer · The Hague, NL</p>
+    <h1>Hi, I'm Krish.<br><span class="grad">I keep production boring.</span></h1>
+    <p class="lead">10+ years in the Netherlands, from application support in banking and asset management to cloud and platform engineering. Today I ship zero-downtime releases on AWS with Terraform and GitHub Actions, with security built into every step, and I put AI agents to work on the boring parts (with a human holding the keys).</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.linkedin.com/in/takeonekrish/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn" href="#work">See the work ↓</a>
+    </div>
+    <div class="term" aria-hidden="true">
+      <div class="term-bar"><i></i><i></i><i></i><span>~/krish $</span></div>
+<pre><span class="p">$</span> terraform plan -out=release.tfplan
+<span class="ok">Plan:</span> 12 to add, 0 to change, 0 to destroy. <span class="c"># standby colour only</span>
+<span class="p">$</span> ./switch-traffic --to green --after health-checks
+<span class="ok">✔</span> green healthy · <span class="ok">✔</span> traffic switched · <span class="ok">✔</span> users noticed nothing
+<span class="p">$</span> echo "downtime"
+<span class="c"># only on my holidays</span></pre>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Impact">
+  <div class="wrap grid4">
+    <div><b>10+</b><span>years running production in finance &amp; SaaS</span></div>
+    <div><b>53</b><span>enterprise apps owned 24x7, 98% of incidents within SLA</span></div>
+    <div><b>−30%</b><span>manual effort, automated away at Shell</span></div>
+    <div><b>−25%</b><span>batch failures after a scheduler migration I led</span></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="sub">The stories behind the numbers. No customer secrets, just the engineering.</p>
+    <div class="cards">
+      <article class="card">
+        <p class="tag">AWS · Terraform · GitHub Actions</p>
+        <h3>Zero-downtime blue-green releases</h3>
+        <p>End-to-end releases of an enterprise EHS &amp; ESG SaaS platform across dev, test, UAT, training and production on a multi-account, multi-region AWS estate. Every step is a reviewed Terraform pull request: database snapshot restore, standby launch, health and readiness checks, traffic switch, old-colour clean-up.</p>
+        <p class="out">Outcome: releases users don't notice, with a rollback that's one switch away.</p>
+      </article>
+      <article class="card">
+        <p class="tag">GitHub Copilot · Least privilege · Human in the loop</p>
+        <h3>AI agents in operations, done safely</h3>
+        <p>Copilot agents that draft deployment PR stacks and notes, watch deployments and production signals, and take routine toil off the team. Tools are scoped and read-only by default; anything that changes production waits for a human's approval, with a full audit trail.</p>
+        <p class="out">Outcome: a diligent intern that never needs coffee, and never gets the production keys.</p>
+      </article>
+      <article class="card">
+        <p class="tag">GitHub Actions · RDS · Cross-account</p>
+        <h3>Self-service data refreshes</h3>
+        <p>Automated cross-account RDS snapshot sharing and copying, plus application backup restores, as reusable GitHub Actions workflows, so refreshing a lower environment with production data is a reviewed, repeatable run instead of a ticket full of manual steps.</p>
+        <p class="out">Outcome: refreshes that are repeatable, auditable and done before lunch.</p>
+      </article>
+      <article class="card">
+        <p class="tag">PowerShell · Python · Ansible · Azure DevOps</p>
+        <h3>Automation at Shell Asset Management</h3>
+        <p>24x7 L2–L4 ownership of 53 applications on ~30 servers and 22 databases. Automated ticket creation, alerting, permission audits and deployments, including Azure DevOps pipelines for AKS, and built an ML CI/CD proof of concept with Docker, Kubernetes and Datadog.</p>
+        <p class="out">Outcome: 30% less manual effort, 98% of incidents within SLA.</p>
+      </article>
+      <article class="card">
+        <p class="tag">Security · Compliance</p>
+        <h3>Security that auditors actually like</h3>
+        <p>Log4j, TLS and Java remediation with Cyber Defense, Oracle Linux hardening with Ansible, the SSL certificate lifecycle, access reviews, and SOX and DORA controls, all wired into ITIL change management and CAB.</p>
+        <p class="out">Outcome: fewer findings, calmer audits.</p>
+      </article>
+      <article class="card">
+        <p class="tag">Control-M · Batch · ETL</p>
+        <h3>Scheduler migration for Aegon Asset Management</h3>
+        <p>Technical lead for moving job scheduling from GECS to Control-M, alongside performance tuning of batch and ETL processing (SSIS, DataStage) and support for SOX audits and DR tests.</p>
+        <p class="out">Outcome: 25% fewer batch failures.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="lab" class="alt">
+  <div class="wrap lab">
+    <div>
+      <h2>The home lab</h2>
+      <p>Off the clock I run a home lab that is monitored better than some production systems I've seen: Docker services on a NAS, Home Assistant, Prometheus &amp; Grafana alerting, UniFi networking, and a small fleet of AI watchdog agents that spot failures and apply pre-approved, logged and reversible fixes.</p>
+      <p class="muted">It's where new tools get tried before they get anywhere near work.</p>
+    </div>
+    <ul class="chips">
+      <li>Docker</li><li>Home Assistant</li><li>Prometheus</li><li>Grafana</li><li>UniFi</li><li>Self-hosted apps</li><li>AI agents</li><li>launchd &amp; cron</li>
+    </ul>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <h2>Journey</h2>
+    <p class="sub">From firefighter to fire-prevention officer.</p>
+    <ol class="timeline">
+      <li><span class="when">2026 – now</span><div><h3>DevSecOps Engineer · Wolters Kluwer</h3><p>Enablon EHS &amp; ESG SaaS. Blue-green releases, multi-account AWS, Terraform, GitHub Actions, on-call, AI-driven operations.</p></div></li>
+      <li><span class="when">2025</span><div><h3>Senior Functional Application Manager · Van Lanschot Kempen</h3><p>Business-critical private-banking and asset-management applications (contract).</p></div></li>
+      <li><span class="when">2019 – 2025</span><div><h3>Application Support Engineer, DevOps &amp; Cloud · Shell Asset Management</h3><p>53 apps 24x7, automation, Azure data platforms, security remediation, Scrum Master.</p></div></li>
+      <li><span class="when">2019</span><div><h3>Management Support Analyst · Keylane</h3><p>Jira, Confluence and ERP administration.</p></div></li>
+      <li><span class="when">2015 – 2019</span><div><h3>Application Support Engineer · Atos for Aegon Asset Management</h3><p>Control-M, ETL, production deployments, scheduler migration lead.</p></div></li>
+      <li><span class="when">2011 – 2015</span><div><h3>B.Tech, Computer Science &amp; Engineering</h3><p>West Bengal University of Technology, India. Then a suitcase, a flight, and zero Dutch (now A2).</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <h2>Toolbox</h2>
+    <div class="skills">
+      <div><h3>Cloud</h3><ul class="chips"><li>AWS</li><li>EC2 &amp; Auto Scaling</li><li>RDS</li><li>S3</li><li>IAM Identity Center</li><li>Systems Manager</li><li>CloudWatch</li><li>Azure</li><li>AKS</li><li>Data Factory</li><li>Databricks</li></ul></div>
+      <div><h3>IaC &amp; CI/CD</h3><ul class="chips"><li>Terraform</li><li>GitHub Actions</li><li>Azure DevOps</li><li>Jenkins</li><li>Ansible</li><li>Git</li><li>Blue-green releases</li></ul></div>
+      <div><h3>Containers &amp; observability</h3><ul class="chips"><li>Docker</li><li>Kubernetes</li><li>Prometheus</li><li>Grafana</li><li>Datadog</li><li>ELK</li><li>Splunk</li></ul></div>
+      <div><h3>Security &amp; compliance</h3><ul class="chips"><li>Least privilege</li><li>Access reviews</li><li>Vulnerability remediation</li><li>Linux hardening</li><li>SOX</li><li>DORA</li><li>ITIL &amp; CAB</li></ul></div>
+      <div><h3>Code &amp; AI</h3><ul class="chips"><li>Python</li><li>Bash</li><li>PowerShell</li><li>HCL</li><li>SQL</li><li>GitHub Copilot agents</li></ul></div>
+      <div><h3>Certifications</h3><ul class="chips"><li>Certified ScrumMaster (CSM)</li><li>Azure Fundamentals</li><li>Snowflake Fundamentals</li><li>CIOP – Financial Markets</li><li>ITIL</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <h2>Let's talk</h2>
+    <p>DevSecOps, platform engineering, cloud security or AI in operations: if you've scrolled this far, the coffee is on me ☕</p>
+    <div class="cta center">
+      <a class="btn primary" href="https://www.linkedin.com/in/takeonekrish/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+      <a class="btn" href="https://github.com/take1krish" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.youtube.com/@StorybyKrish" target="_blank" rel="noopener">YouTube · @StorybyKrish</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y">2026</span> Krishnendu Bhattacharjee · Built with plain HTML &amp; CSS, deployed by GitHub Pages, zero downtime so far.</div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
